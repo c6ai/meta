@@ -17,7 +17,7 @@ require (
 	go.mau.fi/whatsmeow v0.0.0-20240507080416-01b0547014dc
 	golang.org/x/crypto v0.23.0
 	golang.org/x/exp v0.0.0-20240506185415-9bf2ced13842
-	golang.org/x/image v0.16.0
+	golang.org/x/image v0.18.0
 	golang.org/x/net v0.25.0
 	google.golang.org/protobuf v1.34.1
 	maunium.net/go/mauflag v1.0.0
